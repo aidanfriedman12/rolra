@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Bash(pnpm --version)",
+      "Bash(npm --version)",
+      "Bash(pnpm create:*)",
+      "Read(//c/Users/brfri/Desktop/**)",
+      "Bash(mkdir -p rolra-temp)",
+      "Bash(cp -r /c/Users/brfri/Desktop/rolra-temp/* /c/Users/brfri/Desktop/Rolra/)",
+      "Bash(cp /c/Users/brfri/Desktop/rolra-temp/.eslintrc.json /c/Users/brfri/Desktop/Rolra/)",
+      "Bash(cp /c/Users/brfri/Desktop/rolra-temp/.gitignore /c/Users/brfri/Desktop/Rolra/)",
+      "Bash(cp -r /c/Users/brfri/Desktop/rolra-temp/node_modules /c/Users/brfri/Desktop/Rolra/)",
+      "Bash(for f:*)",
+      "Bash(do cp:*)",
+      "Bash(done)",
+      "Bash(cp /c/Users/brfri/Desktop/rolra-temp/.eslintrc.json /c/Users/brfri/Desktop/Rolra/.eslintrc.json)",
+      "Bash(cp /c/Users/brfri/Desktop/rolra-temp/.gitignore /c/Users/brfri/Desktop/Rolra/.gitignore)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm install:*)",
+      "Bash(cmd //c \"rmdir /s /q node_modules\")",
+      "Bash(pnpm list:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm remove:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "mcp__claude_ai_Supabase__list_projects",
+      "mcp__claude_ai_Supabase__list_tables"
+    ]
+  }
+}
